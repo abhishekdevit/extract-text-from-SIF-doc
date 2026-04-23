@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Advanced File Processor</title>
+        <!-- Web Fonts -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+        <!-- PDF.js -->
+        <script src="pdf.min.js"></script>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <main class="container">
+            <header>
+                <h1>Document Processor</h1>
+                <p>Upload PDFs for instant validation and merging.</p>
+            </header>
+
+            <section class="document-section">
+                <div class="doc-row" id="row-tenth">
+                    <div class="doc-info">
+                        <h3>10th Marksheet</h3>
+                        <span class="doc-status status-pending">Pending</span>
+                    </div>
+                    <div class="doc-action">
+                        <div class="btn-group">
+                            <input type="file" id="file-tenth" accept=".pdf"
+                                class="hidden-file-input">
+                            <label for="file-tenth" class="upload-btn">Upload
+                                PDF</label>
+                            <button class="download-btn" id="dl-tenth"
+                                disabled>Download</button>
+                        </div>
+                        <span class="file-name-display" id="name-tenth"></span>
+                    </div>
+                </div>
+
+                <div class="doc-row" id="row-twelfth">
+                    <div class="doc-info">
+                        <h3>12th Marksheet</h3>
+                        <span class="doc-status status-pending">Pending</span>
+                    </div>
+                    <div class="doc-action">
+                        <div class="btn-group">
+                            <input type="file" id="file-twelfth" accept=".pdf"
+                                class="hidden-file-input">
+                            <label for="file-twelfth" class="upload-btn">Upload
+                                PDF</label>
+                            <button class="download-btn" id="dl-twelfth"
+                                disabled>Download</button>
+                        </div>
+                        <span class="file-name-display"
+                            id="name-twelfth"></span>
+                    </div>
+                </div>
+
+                <div class="doc-row" id="row-graduation">
+                    <div class="doc-info">
+                        <h3>Graduation Marksheet</h3>
+                        <span class="doc-status status-pending">Pending</span>
+                    </div>
+                    <div class="doc-action">
+                        <div class="btn-group">
+                            <input type="file" id="file-graduation"
+                                accept=".pdf" class="hidden-file-input">
+                            <label for="file-graduation"
+                                class="upload-btn">Upload PDF</label>
+                            <button class="download-btn" id="dl-graduation"
+                                disabled>Download</button>
+                        </div>
+                        <span class="file-name-display"
+                            id="name-graduation"></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Error Modal -->
+            <div id="error-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close-btn" id="modal-close">&times;</span>
+                    <h2
+                        style="color: #dc3a4a; margin-top: 0; font-size: 20px;">Validation
+                        Error</h2>
+                    <p id="modal-message">An error occurred.</p>
+                    <div style="text-align: right; margin-top: 20px;">
+                        <button id="modal-ok-btn"
+                            class="modal-btn">Close</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script
+            src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+        <script src="script2_lowQuality.js"></script>
+    </body>
+</html>
